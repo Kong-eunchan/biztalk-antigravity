@@ -42,7 +42,7 @@
 
 ## 3. 현재 프로젝트 구조 및 목표 구현 구조
 
-### 현재 구조 (STEP 1 환경 준비 완료)
+### 현재 구조 (STEP 2 백엔드 구현 완료)
 ```text
 biztalk_antigravity/
 ├── .agents/
@@ -138,13 +138,13 @@ biztalk_antigravity/
 - `GET /docs` → FastAPI Swagger UI
 
 ### 5-1. 백엔드 검증
-- [ ] FastAPI 서버 로컬 정상 실행 확인 (`uvicorn main:app --reload --port 8000`)
-- [ ] `GET /health` 호출 시 `200 OK` (`{"status": "ok"}`) 응답 확인
-- [ ] `GET /docs` Swagger UI 접속 및 API 명세 표시 확인
+- [x] FastAPI 서버 로컬 정상 실행 확인 (`uvicorn main:app --reload --port 8000`)
+- [x] `GET /health` 호출 시 `200 OK` (`{"status": "ok"}`) 응답 확인
+- [x] `GET /docs` Swagger UI 접속 및 API 명세 표시 확인
 - [ ] 정적 페이지(`index.html`) 라우팅 동작 확인
-- [ ] `POST /api/convert` 호출 시 4종 수신 대상(`boss`, `colleague`, `client`, `team`)별 프롬프트 적용 및 Upstage `solar-pro4` 정상 응답 확인
-- [ ] 필수값 누락 등 잘못된 입력에 대해 `422` 유효성 검증 오류 반환 확인
-- [ ] CORS 설정으로 프론트엔드에서의 API 호출 허용 확인
+- [x] `POST /api/convert` 호출 시 4종 수신 대상(`boss`, `colleague`, `client`, `team`)별 프롬프트 적용 및 Upstage `solar-pro4` 정상 응답 확인
+- [x] 필수값 누락 등 잘못된 입력에 대해 `422` 유효성 검증 오류 반환 확인
+- [x] CORS 설정으로 프론트엔드에서의 API 호출 허용 확인
 - [x] `.env` 내 `UPSTAGE_API_KEY` 로드 및 `.gitignore` 등록 유지 확인
 
 ### 5-2. 프론트엔드 검증
